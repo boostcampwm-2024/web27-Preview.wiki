@@ -1,7 +1,7 @@
 ## Web27
-* [그라운드 룰](https://github.com/boostcampwm-2024/web27-boostproject/wiki/그라운드-룰)
-* [기획](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획)
-* [디자인](https://github.com/boostcampwm-2024/web27-boostproject/wiki/디자인)
+### [그라운드 룰](https://github.com/boostcampwm-2024/web27-boostproject/wiki/그라운드-룰)
+### [기획](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획)
+### [디자인](https://github.com/boostcampwm-2024/web27-boostproject/wiki/디자인)
 ## 🗓️ 회의록
 * [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차-회의록)
 * [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차-회의록)
