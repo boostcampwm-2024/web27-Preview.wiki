@@ -1,5 +1,6 @@
 ### 주차별 계획
 * [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차)
+* [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차)
 * [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차)
 ### 개발일지
 ### backlog
