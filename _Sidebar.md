@@ -2,13 +2,13 @@
 * [그라운드 룰](https://github.com/boostcampwm-2024/web27-boostproject/wiki/그라운드-룰)
 * [기획](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획)
 * [디자인](https://github.com/boostcampwm-2024/web27-boostproject/wiki/디자인)
-## 🗓️ 주차별 회의록
-* [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차)
-* [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차)
-* [3주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/3주차)
-* [4주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/4주차)
-* [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차)
-* [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차)
+## 🗓️ 회의록
+* [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차-회의록)
+* [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차-회의록)
+* [3주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/3주차-회의록)
+* [4주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/4주차-회의록)
+* [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차-회의록)
+* [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차-회의록)
 ## 📝 개발 일지
 ### 프론트엔드
 * [프론트엔드 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-예제)
@@ -18,4 +18,11 @@
 * [문제 예시](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-예제)
 ## 📁 backlog
 * [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
-## 👋 데모데이
+## 👋 회고
+* [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차)
+* [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차)
+* [3주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/3주차)
+* [4주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/4주차)
+* [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차)
+* [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차)
+## 📣 데모데이
