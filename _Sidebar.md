@@ -1,7 +1,7 @@
 ## Web27
-### [그라운드 룰](https://github.com/boostcampwm-2024/web27-boostproject/wiki/그라운드-룰)
-### [기획](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획)
-### [디자인](https://github.com/boostcampwm-2024/web27-boostproject/wiki/디자인)
+* [그라운드 룰](https://github.com/boostcampwm-2024/web27-boostproject/wiki/그라운드-룰)
+* [기획](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획)
+* [디자인](https://github.com/boostcampwm-2024/web27-boostproject/wiki/디자인)
 ## 🗓️ 회의록
 * [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차-회의록)
 * [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차-회의록)
@@ -10,9 +10,9 @@
 * [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차-회의록)
 * [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차-회의록)
 ## 📝 개발 일지
-### [프론트엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-개발-일지)
-### [백엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-개발-일지)
-### [문제 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-공유)
+* [프론트엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-개발-일지)
+* [백엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-개발-일지)
+* [문제 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-공유)
 ## 📁 backlog
 * [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
 ## 👋 회고
