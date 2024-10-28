@@ -11,11 +11,11 @@
 * [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차-회의록)
 ## 📝 개발 일지
 ### 프론트엔드
-* [프론트엔드 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-예제)
+* [프론트엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-개발-일지)
 ### 백엔드
-* [백엔드 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-예제)
+* [백엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-개발-일지)
 ### 문제 공유
-* [문제 예시](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-예제)
+* [문제 기록](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-기록)
 ## 📁 backlog
 * [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
 ## 👋 회고
