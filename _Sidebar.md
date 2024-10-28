@@ -7,5 +7,5 @@
 * [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차)
 ## 개발일지
 ## backlog
-* [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog 예제)
+* [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
 ## 데모데이
