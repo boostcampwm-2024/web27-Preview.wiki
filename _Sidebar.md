@@ -10,6 +10,7 @@
 * [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차-회의록)
 * [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차-회의록)
 ## 📝 개발 일지
+* [공통 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/공통-개발-일지)
 * [프론트엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-개발-일지)
 * [백엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-개발-일지)
 * [문제 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-공유)
