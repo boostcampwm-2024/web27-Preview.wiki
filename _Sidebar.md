@@ -24,3 +24,4 @@
 * [5주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/5주차-회고)
 * [6주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/6주차-회고)
 ## 📣 데모데이
+* [기획 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/기획-공유)
