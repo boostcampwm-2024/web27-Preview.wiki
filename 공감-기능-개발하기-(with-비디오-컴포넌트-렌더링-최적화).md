@@ -57,7 +57,9 @@ socket.on(
 - 본인이 리액션을 했을 때, 본인을 제외한 피어 컴포넌트가 리렌더링되면서 깜빡임
 - 타인이 리액션을 했을 때, 본인을 제외한 타 피어 컴포넌트가 리렌더링되면서 깜빡임
 
-![Nov-11-2024 18-15-55.gif](https://prod-files-secure.s3.us-west-2.amazonaws.com/e1ec33c1-2b69-4aa8-88fc-22a0d17eaa63/e28f3c22-fc0b-45e3-a402-5ae0719530dd/Nov-11-2024_18-15-55.gif)
+![Nov-11-2024 18-15-55](https://github.com/user-attachments/assets/5794f9dc-f3fa-4c06-aa94-763c682edd50)
+
+
 
 ### 원인
 
@@ -212,4 +214,4 @@ export default DisplayMediaStream;
 
 개선 후에는 비디오 컴포넌트가 리렌더링되지 않아 깜빡임 현상이 해결된 것을 볼 수 있다.
 
-![Nov-11-2024 19-58-10.gif](https://prod-files-secure.s3.us-west-2.amazonaws.com/e1ec33c1-2b69-4aa8-88fc-22a0d17eaa63/e6317819-7716-4147-91b0-76c4d2c20def/Nov-11-2024_19-58-10.gif)
+![공감기능 구현 완료](https://github.com/user-attachments/assets/b5da13cf-73e1-459d-b454-0ac02dfbb898)
