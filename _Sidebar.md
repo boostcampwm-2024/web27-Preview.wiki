@@ -17,8 +17,6 @@
 ## 🥊 트러블슈팅
 * [프론트엔드](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-트러블슈팅)
 * [백엔드](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-트러블슈팅)
-## 📁 backlog
-* [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
 ## 👋 회고
 * [1주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/1주차-회고)
 * [2주차](https://github.com/boostcampwm-2024/web27-boostproject/wiki/2주차-회고)
