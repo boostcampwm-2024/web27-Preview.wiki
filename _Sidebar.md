@@ -14,7 +14,7 @@
 * [공통 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/공통-개발-일지)
 * [프론트엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/프론트엔드-개발-일지)
 * [백엔드 개발 일지](https://github.com/boostcampwm-2024/web27-boostproject/wiki/백엔드-개발-일지)
-* [문제 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/문제-공유)
+* [문제 공유](https://github.com/boostcampwm-2024/web27-boostproject/wiki/트러블슈팅)
 ## 📁 backlog
 * [backlog 예제](https://github.com/boostcampwm-2024/web27-boostproject/wiki/backlog-예제)
 ## 👋 회고
